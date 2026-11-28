@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech Fest Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>College Tech Fest 2026</h1>
+</header>
+
+<main>
+    <form id="myForm">
+        <h2>Registration Form</h2>
+
+        <label>Full Name:</label>
+        <input type="text" id="name">
+
+        <label>Email:</label>
+        <input type="email" id="email">
+
+        <label>Mobile Number:</label>
+        <input type="tel" id="mobile">
+
+        <label>Select Event:</label>
+        <select id="event">
+            <option value="">Choose Event</option>
+            <option>Coding</option>
+            <option>Web Designing</option>
+            <option>Quiz</option>
+        </select>
+
+        <label>Year:</label>
+        <input type="radio" name="year" value="1st"> 1st Year
+        <input type="radio" name="year" value="2nd"> 2nd Year
+
+        <button type="submit">Register</button>
+
+        <p id="message"></p>
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 College Tech Fest</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
